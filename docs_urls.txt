@@ -1,0 +1,3 @@
+# Optional manual fallback list used when no allowed sitemap/index is available.
+# One docs URL per line, for example:
+# https://docs.zushealth.com/docs/intro-to-zus
